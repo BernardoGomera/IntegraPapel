@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f3">
+  <meta name="description" content="Papelería bonita y útil para estudiar, crear y organizarte. Compra online en IntegraPapel.">
+  <title>IntegraPapel — Ideas que se ponen en papel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="/styles.css" rel="stylesheet">
+</head>
+<body>
+  <div class="announcement-bar">Un chin de inspiración y envío gratis en pedidos desde RD$1,500 <span>✦</span></div>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container">
+      <a class="navbar-brand brand-lockup" href="#" aria-label="IntegraPapel, inicio">
+        <span class="brand-mark" aria-hidden="true"><i class="bi bi-flower1"></i></span>
+        <span class="brand-name">integra<span>papel</span><small>papelería para tus ideas</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#tienda">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#favoritos">Favoritos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nosotros">Nuestra historia</a></li>
+        </ul>
+        <button class="cart-button" data-bs-toggle="offcanvas" data-bs-target="#cartPanel" aria-label="Abrir carrito">
+          <i class="bi bi-bag"></i><span>Mi carrito</span><span id="cart-count" class="cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> PAPELERÍA CON BUENA VIBRA</span>
+        <h1>Tus ideas merecen<br>un <span>lindo comienzo.</span></h1>
+        <p>Un cuaderno nuevo, colores que inspiran y un espacio para todo lo que sueñas. Lo bueno empieza por aquí.</p>
+        <a class="button-primary" href="#tienda">Explorar la tienda <i class="bi bi-arrow-up-right"></i></a>
+        <div class="hero-note"><span class="note-stars">★★★★★</span> Favorita de estudiantes y creativos dominicanos</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo"></div>
+        <div class="hero-sticker"><i class="bi bi-heart-fill"></i><span>Hazlo<br>a tu manera</span></div>
+        <div class="hero-caption"><span>01 / inspiración diaria</span><span>♡</span></div>
+      </div>
+      <span class="hero-sparkle sparkle-one">✳</span><span class="hero-sparkle sparkle-two">✦</span>
+    </section>
+
+    <section class="category-strip">
+      <div class="container category-inner">
+        <span class="category-title">¿Qué andas buscando?</span>
+        <button class="category-chip active" data-category="Todo">Todo <span>08</span></button>
+        <button class="category-chip" data-category="Cuadernos">Cuadernos <i class="bi bi-arrow-up-right"></i></button>
+        <button class="category-chip" data-category="Escritura">Escritura <i class="bi bi-arrow-up-right"></i></button>
+        <button class="category-chip" data-category="Organización">Organización <i class="bi bi-arrow-up-right"></i></button>
+        <button class="category-chip" data-category="Accesorios">Accesorios <i class="bi bi-arrow-up-right"></i></button>
+      </div>
+    </section>
+
+    <section class="products-section container" id="tienda">
+      <div class="section-heading">
+        <div><span class="eyebrow">COSITAS QUE TE VAN A ENCANTAR</span><h2>Tu próximo favorito <span>está aquí.</span></h2></div>
+        <label class="search-box"><i class="bi bi-search"></i><input id="product-search" type="search" placeholder="Busca algo bonito..." aria-label="Buscar productos"></label>
+      </div>
+      <div id="product-grid" class="row g-4 product-grid" aria-live="polite">
+        <div class="col-12 loading-state">Buscando cositas chulas para ti…</div>
+      </div>
+      <p class="product-footnote">Precios en pesos dominicanos · Compra sencilla y sin complicaciones.</p>
+    </section>
+
+    <section class="promo-section" id="favoritos">
+      <div class="container promo-inner">
+        <div class="promo-icon"><i class="bi bi-box2-heart"></i></div>
+        <div><span class="eyebrow">UN DETALLE QUE SE SIENTE</span><h2>Regala creatividad.<br><span>Regala posibilidades.</span></h2><p>Arma tu combo favorito y dale a alguien ese empujoncito para crear.</p></div>
+        <a class="button-primary button-light" href="#tienda">Arma tu combo <i class="bi bi-arrow-up-right"></i></a>
+        <span class="promo-doodle">✳</span>
+      </div>
+    </section>
+
+    <section class="about-section container" id="nosotros">
+      <div class="about-mark"><i class="bi bi-flower1"></i></div>
+      <div><span class="eyebrow">HECHO CON CARIÑO, AQUÍ MISMO</span><h2>Pequeñas cosas.<br><span>Grandes ideas.</span></h2></div>
+      <p>IntegraPapel nació para que estudiar y crear se sientan un poquito más chulos. Somos una tiendita dominicana, hecha con mucho cariño y ganas de crecer.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand-lockup footer-brand" href="#"><span class="brand-mark"><i class="bi bi-flower1"></i></span><span class="brand-name">integra<span>papel</span><small>papelería para tus ideas</small></span></a><span>Hecho con cariño en República Dominicana <span class="footer-heart">♥</span></span><span>© 2026 IntegraPapel</span></div></footer>
+
+  <div class="offcanvas offcanvas-end cart-panel" tabindex="-1" id="cartPanel" aria-labelledby="cartTitle">
+    <div class="offcanvas-header"><div><span class="eyebrow">TUS COSITAS</span><h2 class="offcanvas-title" id="cartTitle">Mi carrito <span id="drawer-count">(0)</span></h2></div><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button></div>
+    <div class="offcanvas-body"><div id="cart-items"></div><div class="cart-bottom"><div class="cart-total"><span>Subtotal</span><strong id="cart-total">RD$0</strong></div><p>El envío se coordina al confirmar tu pedido.</p><button id="checkout-button" class="button-primary w-100">Continuar con mi pedido <i class="bi bi-arrow-right"></i></button></div></div>
+  </div>
+
+  <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content checkout-content">
+      <div class="modal-header border-0"><div><span class="eyebrow">YA CASI, CORAZÓN</span><h2 class="modal-title" id="checkoutTitle">Completa tu pedido</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <form id="checkout-form"><div class="modal-body pt-0">
+        <label class="form-label" for="customer-name">Tu nombre</label><input class="form-control" id="customer-name" name="customerName" required maxlength="100" autocomplete="name" placeholder="¿Cómo te llamas?">
+        <label class="form-label mt-3" for="customer-email">Correo electrónico</label><input class="form-control" id="customer-email" name="email" required type="email" maxlength="160" autocomplete="email" placeholder="tu@correo.com">
+        <label class="form-label mt-3" for="customer-address">Dirección de entrega</label><textarea class="form-control" id="customer-address" name="address" required maxlength="300" rows="2" autocomplete="street-address" placeholder="Sector, calle y cualquier detalle útil"></textarea>
+        <div id="checkout-feedback" class="checkout-feedback" role="status"></div>
+      </div><div class="modal-footer border-0 pt-0"><button class="button-primary w-100" id="submit-order" type="submit">Confirmar pedido · <span id="checkout-total">RD$0</span></button></div></form>
+    </div></div>
+  </div>
+  <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="store-toast" class="toast" role="status"><div class="toast-body"><i class="bi bi-check-circle-fill"></i> <span id="toast-message">Agregado a tu carrito.</span></div></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
