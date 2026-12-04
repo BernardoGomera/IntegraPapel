@@ -1,0 +1,11 @@
+IntegraPapel — parche web de monitoreo y control de acceso API
+Copiar app, routes y resources sobre PapeleriaWeb tras guardar respaldo.
+No cambiar .env ni ejecutar migraciones. Se requiere 01_web.sql ya instalado.
+El panel utiliza la ruta y permiso ver.sincronizacion existentes. Conserva la restricción local del prototipo.
+Las rutas API y los formatos JSON de sincronización no cambian. El endpoint administrativo ?json=1 ahora devuelve resumen, sucursal y registros.
+El historial muestra recepciones únicas confirmadas, no intentos fallidos ni pendientes del escritorio.
+Pruebas: php artisan optimize:clear; php artisan route:list --path=api; php artisan serve.
+Abrir /prototipo/sincronizacion con una cuenta autorizada. Comprobar filtros y paginación.
+GET /api/v1/conexion con token válido debe devolver 200; sin token 401; con token sin permiso 403.
+Repetir 01_producto.ps1 y 02_operaciones.ps1 con los JSON originales y token privado: deben devolver duplicado.
+No se ha probado contra MySQL del usuario. No es una auditoría integral ni habilita despliegue público.

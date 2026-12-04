@@ -1,0 +1,1 @@
+document.querySelectorAll('.foto img').forEach(img=>{function fallback(){const text=document.createElement('div');text.className='sin-foto';text.textContent='Fotografía no disponible';img.replaceWith(text);}img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback();});

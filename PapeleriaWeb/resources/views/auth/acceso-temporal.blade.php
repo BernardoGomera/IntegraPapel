@@ -1,0 +1,4 @@
+@extends('ui.base')
+@section('body')
+<div class="login"><div class="identity"><div class="brand">IntegraPapel</div><h1 style="margin-top:55px">Tu negocio, en un solo lugar.</h1><p>Gestión de inventario, ventas y costos para papelerías.</p></div><div><h1>Bienvenido</h1><p class="muted">Inicia sesión para consultar tu negocio.</p>@foreach($errors->all() as $error)<p class="negative">{{ $error }}</p>@endforeach<form method="POST" action="{{ route('login.entrar') }}">@csrf<label for="usuario">Usuario</label><input id="usuario" name="usuario" value="{{ old('usuario') }}" required autocomplete="username"><label for="password">Contraseña</label><input id="password" type="password" name="password" required autocomplete="current-password"><button>Iniciar sesión</button></form><p style="margin-top:18px"><a href="{{ route('papelia.inicio') }}">Visitar catálogo público →</a></p></div></div>
+@endsection

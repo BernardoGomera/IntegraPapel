@@ -1,0 +1,10 @@
+ACTUALIZACIÓN DE RUTAS - INTEGRAPAPEL / PAPELIA
+1. Detener artisan serve. Respaldar el proyecto, especialmente routes/web.php.
+2. Copiar app, resources y routes a la raíz del proyecto, reemplazando archivos.
+   El web.php incluido corresponde a la instalación descrita en el chat. Si agregaste rutas propias, consérvalas manualmente; no dupliques los require.
+3. Eliminar solo estos dos archivos antiguos (si existen):
+   app/Http/Controllers/Publico/CatalogoController.php
+   resources/views/ui/catalogo.blade.php
+4. Ejecutar php artisan optimize:clear; php artisan route:list; php artisan serve (comandos separados).
+5. Probar /, /papelia, /prototipo/catalogo, /login y el menú administrativo.
+Se conserva la restricción local, la autenticación, permisos, modelos, imágenes y base de datos. La ruta antigua redirige; no renderiza un segundo catálogo. Validación estática únicamente; no probado en el servidor del usuario.

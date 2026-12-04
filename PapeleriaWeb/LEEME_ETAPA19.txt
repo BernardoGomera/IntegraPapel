@@ -1,0 +1,6 @@
+ETAPA 19 - Interfaz web
+Aplicar después de las etapas 16 y 18. Respalda resources/views y public antes de copiar.
+Solo reemplaza vistas Blade y añade CSS/JS. No cambia rutas, controladores, SQL, credenciales ni permisos.
+Desde la raíz: php artisan view:clear; php artisan view:cache; php artisan serve
+Pruebas manuales: login, mostrar/ocultar contraseña; navegación por rol; filtros y limpiar; paginación; detalles; monitor; catálogo en 360px, 768px y escritorio; navegación con Tab.
+Las pruebas funcionales de etapas 17 y 18 que no se hayan confirmado permanecen pendientes.

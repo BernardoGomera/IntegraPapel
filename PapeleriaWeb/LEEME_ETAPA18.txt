@@ -1,0 +1,6 @@
+ETAPA 18 - aislamiento inicial
+Aplicar sobre el proyecto con Monitoreo_Seguridad instalado. Respaldar los archivos que se reemplazan.
+Una base de datos por papeleria: el middleware rechaza todas las rutas de negocio si hay cero o mas de una papeleria o esta inactiva. No borrar papelerias para solucionar un 503.
+Usuarios, ventas, compras, inventario, rentabilidad y metricas comerciales limitados a la sucursal del usuario, incluso propietario. Catalogo, articulos, roles y otros maestros siguen compartidos dentro de un mismo negocio. El contador de articulos activos es del negocio.
+No se modifica esquema ni datos. No habilita produccion: SoloPrototipoLocal sigue activo. No constituye aislamiento multiempresa en una misma BD ni auditoria completa.
+Ejecutar pruebas/09_aislamiento.ps1 y pruebas/10_auditoria.sql. La prueba HTTP usa un ID inexistente, no demuestra aislamiento real entre dos sucursales pobladas; realizar esa prueba en una BD de ensayo antes del despliegue.
